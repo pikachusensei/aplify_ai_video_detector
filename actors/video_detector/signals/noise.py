@@ -24,3 +24,19 @@ def noise_variance(residual):
     Compute variance of noise residual.
     """
     return float(np.var(residual))
+
+def noise_correlation(residual1, residual2):
+    """
+    Compute correlation between two noise residuals.
+    """
+
+    r1 = residual1.flatten()
+    r2 = residual2.flatten()
+
+    # Avoid division by zero
+    if r1.std() == 0 or r2.std() == 0:
+        return 0.0
+
+    corr = np.corrcoef(r1, r2)[0, 1]
+    return float(corr)
+
