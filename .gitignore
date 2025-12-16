@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Data (generated / private)
+actors/data/input/
+actors/data/frames/
+
+# OS
+.DS_Store
+Thumbs.db
